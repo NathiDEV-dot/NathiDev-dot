@@ -15,7 +15,7 @@ Software Engineering graduate from Eduvos specializing in full-stack application
 - Currently learning: Kubernetes and Advanced Azure Architecture
 - Looking to collaborate on: Accessibility technology and FinTech projects
 - Ask me about: Clean Architecture, C#/.NET, Flutter, Azure Functions
-- Contact: nkosinathit217@gmail.com | 072 818 5378
+- Contact: nkosinathit217@gmail.com 
 
 ---
 
