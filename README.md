@@ -15,7 +15,7 @@ Pretoria, South Africa
 
 Software engineering graduate building reusable .NET libraries and secure, event-driven backend systems, with an emphasis on architecture, cloud integration and automated testing.
 
-I design and publish open-source NuGet packages that solve real infrastructure problems — authentication, media handling, and regional validation — with a focus on Clean Architecture, cloud-native patterns, and production-grade reliability.
+I design and publish open-source NuGet packages that solve real infrastructure problems, authentication, media handling, and regional validation, with a focus on Clean Architecture, cloud-native patterns, and production-grade reliability.
 
 ---
 
@@ -26,7 +26,7 @@ I design and publish open-source NuGet packages that solve real infrastructure p
 [![NuGet](https://img.shields.io/nuget/v/PGLN.Auth?style=flat-square&label=NuGet&color=004880)](https://www.nuget.org/packages/PGLN.Auth)
 [![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?style=flat-square&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
 
-A reusable authentication and identity platform for ASP.NET Core applications — built with Clean Architecture, CQRS, and vertical slices.
+A reusable authentication and identity platform for ASP.NET Core applications, built with Clean Architecture, CQRS, and vertical slices.
 
 **Capabilities**
 
