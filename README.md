@@ -1,57 +1,115 @@
 # Nkosinathi Tshabalala
 
-**Software Engineer | Full-Stack Developer | Cloud Enthusiast**
+**Software Engineer | C# · .NET 10 · Backend · AWS**
 
-[![Email](https://img.shields.io/badge/Email-nkosinathit217%40gmail.com-blue?style=flat-square&logo=gmail)](mailto:nkosinathit217@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-NathiDEV--dot-black?style=flat-square&logo=github)](https://github.com/NathiDEV-dot)
+Pretoria, South Africa
+
+[![Email](https://img.shields.io/badge/Email-nkosinathit217%40gmail.com-1f4a7a?style=flat-square&logo=gmail&logoColor=white)](mailto:nkosinathit217@gmail.com)
+[![NuGet](https://img.shields.io/badge/NuGet-PGLN.Auth-004880?style=flat-square&logo=nuget&logoColor=white)](https://www.nuget.org/packages/PGLN.Auth)
+[![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?style=flat-square&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
+[![License](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](https://opensource.org/licenses/MIT)
 
 ---
 
 ## About
 
-Software Engineering graduate from Eduvos specializing in full-stack applications with clean architecture and cloud integration. Focused on building scalable, production-ready systems that solve real-world problems.
+Software engineering graduate building reusable .NET libraries and secure, event-driven backend systems, with an emphasis on architecture, cloud integration and automated testing.
 
-- Currently working on: Azure deployment of Debt Management System
-- Currently learning: Kubernetes and Advanced Azure Architecture
-- Looking to collaborate on: Accessibility technology and FinTech projects
-- Ask me about: Clean Architecture, C#/.NET, Flutter, Azure Functions
-- Contact: nkosinathit217@gmail.com 
+I design and publish open-source NuGet packages that solve real infrastructure problems — authentication, media handling, and regional validation — with a focus on Clean Architecture, cloud-native patterns, and production-grade reliability.
 
 ---
 
-## Technical Stack
+## Featured Project
 
-### Languages & Frameworks
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+### PGLN.Auth
 
-### Cloud & DevOps
-![Azure Functions](https://img.shields.io/badge/Azure_Functions-0062AD?style=for-the-badge&logo=azure-functions&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+[![NuGet](https://img.shields.io/nuget/v/PGLN.Auth?style=flat-square&label=NuGet&color=004880)](https://www.nuget.org/packages/PGLN.Auth)
+[![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?style=flat-square&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
 
-### Architecture & Design
-![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-6DB33F?style=for-the-badge&logo=clean-architecture&logoColor=white)
-![Domain Driven Design](https://img.shields.io/badge/DDD-FF6F00?style=for-the-badge&logo=domain-driven-design&logoColor=white)
-![CQRS](https://img.shields.io/badge/CQRS-FF4785?style=for-the-badge&logo=cqrs&logoColor=white)
-![Microservices](https://img.shields.io/badge/Microservices-00C7B7?style=for-the-badge&logo=microservices&logoColor=white)
+A reusable authentication and identity platform for ASP.NET Core applications — built with Clean Architecture, CQRS, and vertical slices.
 
-### Testing & Quality
-![xUnit](https://img.shields.io/badge/xUnit-5E5E5E?style=for-the-badge&logo=xunit&logoColor=white)
-![Moq](https://img.shields.io/badge/Moq-9B4F96?style=for-the-badge&logo=moq&logoColor=white)
-![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
+**Capabilities**
+
+| Category | Features |
+|----------|----------|
+| **Identity** | Registration, email confirmation, login, account lockout |
+| **Tokens** | JWT access tokens, refresh-token rotation, replay detection |
+| **Sessions** | Session management, logout, logout-all, trusted devices |
+| **Recovery** | Forgot password, reset password, change password |
+| **Security** | Step-up authentication, rate limiting, login throttling |
+| **External** | Google OAuth authentication |
+| **Messaging** | Transactional outbox, Amazon SQS, Lambda + SES worker, idempotent PostgreSQL inbox |
+| **Persistence** | PostgreSQL via EF Core, packaged migrations API |
+
+**Stack:** C# · .NET 10 · ASP.NET Core · EF Core · PostgreSQL · AWS (SQS, SES, Lambda, CDK) · Docker · GitHub Actions
+
+[Repository](https://github.com/NuGetPackagesPGLN/PGLN.JwtAuth) · [NuGet Package](https://www.nuget.org/packages/PGLN.Auth)
 
 ---
 
-## Featured Projects
+## Open-Source Libraries
 
-### SASL Learning Mobile Platform
+### PGLN.Media
 
-**Flutter · REST API · JWT · SignalR**
+[![NuGet](https://img.shields.io/nuget/v/PGLN.Media.Abstractions?style=flat-square&label=NuGet&color=004880)](https://www.nuget.org/packages/PGLN.Media.Abstractions)
 
-A mobile learning platform for Deaf students, developed in collaboration with TransOranje School for the Deaf for requirements gathering.
+A modular media ecosystem — file signature (magic-number) validation, MIME and extension checks, configurable size limits, storage abstractions, and Azure storage integration.
+
+The `Abstractions` package provides core interfaces, models, and enums shared across all media packages: `Media`, `MediaStatus`, `IMediaStorage`, `IMediaRepository`, `IImageProcessor`, `IMediaValidator`, `IBackgroundTaskQueue`, and `ThumbnailRequest`. All public APIs are fully documented with XML comments.
+
+[Repository](https://github.com/NuGetPackagesPGLN/PGLN.Media) · [NuGet Package](https://www.nuget.org/packages/PGLN.Media.Abstractions)
+
+### SAValidation
+
+South African phone-number validation and normalization — mobile operator detection, landline area identification, and structured validation results. Includes a shared Common package.
+
+[Repository](https://github.com/NuGetPackagesPGLN/SAValidation) · NuGet: `SAValidation.PhoneNumbers`
+
+---
+
+## Technical Skills
+
+**Languages & Frameworks**
+C# · .NET 10 · ASP.NET Core · Minimal APIs · REST
+
+**Data & Persistence**
+EF Core · PostgreSQL · SQL · xUnit
+
+**AWS & DevOps**
+Lambda · SQS · SES · CDK · CloudFormation · IAM · VPC · SSM · AWS CLI · Docker · Git · GitHub Actions · PowerShell · NuGet
+
+**Architecture**
+Clean Architecture · CQRS · Vertical Slice · Dependency Injection · Transactional Outbox · Idempotent Inbox · Event-driven design · Infrastructure as Code
+
+**Authentication & Security**
+JWT · Refresh-token rotation · Step-up authentication · Trusted devices · Google OAuth · Rate limiting · Account lockout
+
+---
+
+## Education
+
+**BSc Information Technology** — Software Engineering
+Eduvos, Pretoria · 2023 – 2025
+76% average · 18 distinctions
+
+---
+
+## Community
+
+Co-founder of the **EduDev coding club** — weekly challenges and peer code reviews.
+
+---
+
+## Connect
+
+[![GitHub](https://img.shields.io/badge/GitHub-NathiDEV--dot-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/NathiDEV-dot)
+[![NuGet](https://img.shields.io/badge/NuGet-PGLN.Auth-004880?style=flat-square&logo=nuget&logoColor=white)](https://www.nuget.org/packages/PGLN.Auth)
+[![Email](https://img.shields.io/badge/Email-nkosinathit217%40gmail.com-1f4a7a?style=flat-square&logo=gmail&logoColor=white)](mailto:nkosinathit217@gmail.com)
+
+---
+
+<div align="center">
+
+*Building reusable .NET infrastructure for secure, event-driven systems.*
+
+</div>
